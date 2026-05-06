@@ -1,0 +1,14 @@
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\bin\Debug\net10.0\oleholehPBO1.exe
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\bin\Debug\net10.0\oleholehPBO1.deps.json
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\bin\Debug\net10.0\oleholehPBO1.runtimeconfig.json
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\bin\Debug\net10.0\oleholehPBO1.dll
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\bin\Debug\net10.0\oleholehPBO1.pdb
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.AssemblyInfoInputs.cache
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.AssemblyInfo.cs
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.csproj.CoreCompileInputs.cache
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.dll
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\refint\oleholehPBO1.dll
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.pdb
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\oleholehPBO1.genruntimeconfig.cache
+C:\Users\Acer User\source\repos\oleholehPBO1\oleholehPBO1\obj\Debug\net10.0\ref\oleholehPBO1.dll
